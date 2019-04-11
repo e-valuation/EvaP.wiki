@@ -10,7 +10,7 @@ Data deletion
 * Results can be archived ([#1219](https://github.com/fsr-de/EvaP/pull/1219)), making them invisible for all users except managers and the respective contributors
 
 Data visibility
-* The user group with the most rights (managers) can be kept very small by the introduction of a second group (reviewers), which can assist managers with reviewing comments ([#920](https://github.com/fsr-de/EvaP/pull/920), [#1230](https://github.com/fsr-de/EvaP/pull/1230)). They have limited edit rights and cannot see user profiles and archived results.
+* The user group with the most rights (managers) can be kept very small by the introduction of a second group (reviewers), which can assist managers with reviewing comments ([#920](https://github.com/fsr-de/EvaP/pull/920), [#1230](https://github.com/fsr-de/EvaP/pull/1230)). Reviewrs have limited edit rights and cannot see user profiles and archived results.
 * (tbd) Staff users must explicitly enable the "Staff mode" to use their additional viewing and editing rights ([#1109](https://github.com/fsr-de/EvaP/pull/1109))
 * External users can only see their own courses ([#1085](https://github.com/fsr-de/EvaP/pull/1085))
 * Courses marked as private can only be seen by their contributors, participants, and staff users ([#807](https://github.com/fsr-de/EvaP/pull/807))
