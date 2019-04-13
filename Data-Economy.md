@@ -14,4 +14,4 @@ Data visibility
 * (tbd) Staff users must explicitly enable the "Staff mode" to use their additional viewing and editing rights ([#1109](https://github.com/fsr-de/EvaP/pull/1109))
 * External users can only see their own courses ([#1085](https://github.com/fsr-de/EvaP/pull/1085))
 * Courses marked as private can only be seen by their contributors, participants, and staff users ([#807](https://github.com/fsr-de/EvaP/pull/807))
-* Results are shown to different user groups only when certain thresholds are met [[Publishing-Results]]
+* Results are shown to different user groups only when certain thresholds are met, see [[Publishing-Results]]
