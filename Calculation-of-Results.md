@@ -5,12 +5,18 @@ For each non-text question its grade is the average of all given answers.
 
 ### Calculation of the total grades
 
-The calculation of the total grade differentiates between grade/non-grade questions and between general questions/questions about contributors. All mentioned constants can be changed in the settings file.
+Generally, the grade calculation distinguishes between grade questions and non-grade questions. The idea is that grade questions are used as "summary questions" along the lines of "how would you rate the course in total", which is why they have the same weight regardless of how many non-grade questions there are.
 
-For each contributor an average grade is calculated weighted by grade questions (`CONTRIBUTOR_GRADE_QUESTIONS_WEIGHT`, default: 4) and non-grade questions (`CONTRIBUTOR_NON_GRADE_RATING_QUESTIONS_WEIGHT`, default: 6).
+The overall grade for a course is the average of three averages: the **contributions average**, the **general grade questions average**, and the **general non-grade questions average**. They are weighted by `CONTRIBUTIONS_WEIGHT`, `GENERAL_GRADE_QUESTIONS_WEIGHT`, and `GENERAL_NON_GRADE_QUESTIONS_WEIGHT` (default for all of them is 1), respectively.
 
-All contributor grades are then averaged weighted by the maximum number of votes any question of each contributor received.
+These three grades should rate the course's contributors, the course's contents, and the overall feeling the participants had. These three sections have a constant weight, independent of how many answers were given in each of the sections, since e.g. more contributors don't make the course's contents less important. (However, this might give individual answers a very high weight if one of those sections receives a very small number of answers, similar to the problem described in [#1222](https://github.com/fsr-de/EvaP/issues/1222). We simply hope this problem does not happen in practice, as these sections usually get a comparable number of answers, compared to individual questions, whose answer count might differ substantially.)
 
-For the general questions two average grades for all grade questions and for all non-grade questions are calculated.
+The **general [non-]grade questions average** is calculated from the **course question's grades**, weighted by the number of answers for each question. [#1222](https://github.com/fsr-de/EvaP/issues/1222) explains why this weight is important.
 
-These two and the overall contributor average grade are then averaged by using the weights `GENERAL_GRADE_QUESTIONS_WEIGHT`, `GENERAL_NON_GRADE_QUESTIONS_WEIGHT`, `CONTRIBUTIONS_WEIGHT` (default for all of them is 1) to a total grade.
+The **contributions average** is calculated from **one grade for each contributor**, weighted by the maximum number of answers this contributor got for any of their questions.
+
+This weight is an approximation for "how many voters did evaluate this person" (which we cannot determine exactly), which in turn is an approximation for "how important/impactful was that person for this course". This might not be a good approximation, but it's the best we came up with.
+
+The **grade of each contributor** is the average of two averages: one for grade questions, and one for non-grade questions. They are weighted by `CONTRIBUTOR_GRADE_QUESTIONS_WEIGHT`, default: 4) and non-grade questions (`CONTRIBUTOR_NON_GRADE_RATING_QUESTIONS_WEIGHT`, default: 6), respectively, and calculated analogously to the general [non-]grade questions average.
+
+The grade of each contributor, although calculated as an intermediate result, cannot be seen in the UI to not give grades to individuals, which felt weird to us, and to not encourage comparisons between contributors.
