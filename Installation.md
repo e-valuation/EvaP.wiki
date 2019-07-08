@@ -112,10 +112,32 @@ INSTALLED_APPS += ('django_auth_kerberos',)
 MIDDLEWARE_CLASSES += ('django_auth_kerberos.backends.KrbBackend',)
 ```
 
+Database Clustering
+------------------------------------------
+Changes introduced in #1335 rely on postgres regularly clustering a table (https://www.postgresql.org/docs/9.1/sql-cluster.html). The regular re-execution will be set up with a cronjob listed below, but initially, these commands will have to be run once after setting up evap:
+```
+# Open psql as user postgres, select database evap
+sudo -H -u postgres psql -U postgres -d evap
+
+# List evaluation_ratinganswercounter table details - search for the name of the index on the id
+# should look like evaluation_ratinganswercounter_pkey
+\d evaluation_ratinganswercounter
+
+# Cluster this table from this index
+cluster evaluation_ratingsanswercounter NAME_OF_ID_INDEX
+
+# Repeat the same thing for evaluation_textanswer
+\d evaluation_textanswer
+cluster evaluation_textanswer NAME_OF_ID_INDEX
+```
+
+Postgres will remember that these tables were clustered based on these indices and redo the operation when just invoking `cluster`.
+
+
 Cron Configuration
 ------------------------------------------
 
-EvaP has components which need to react to timed events. This behavior is implemented by running two cronjobs, which in turn trigger a management command.
+EvaP has components which need to react to timed events. This behavior is implemented by running cronjobs, which in turn trigger a management command.
 
 This should run daily:
 
@@ -123,6 +145,7 @@ This should run daily:
 
     pushd  <path_to_repository>
     sudo -H -u evap /usr/bin/python manage.py send_reminders
+    sudo -H -u postgres psql -U postgres -d evap -c "cluster"
     popd
 
 This should run every five minutes:
