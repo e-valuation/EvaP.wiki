@@ -153,5 +153,5 @@ This should run every five minutes:
     #!/bin/sh
 
     pushd  <path_to_repository>
-    sudo -H -u evap /usr/bin/python manage.py update_course_states
+    sudo -H -u evap /usr/bin/python manage.py update_evaluation_states
     popd
