@@ -124,11 +124,11 @@ sudo -H -u postgres psql -U postgres -d evap
 \d evaluation_ratinganswercounter
 
 # Cluster this table from this index
-cluster evaluation_ratingsanswercounter NAME_OF_ID_INDEX
+cluster evaluation_ratingsanswercounter using NAME_OF_ID_INDEX;
 
 # Repeat the same thing for evaluation_textanswer
 \d evaluation_textanswer
-cluster evaluation_textanswer NAME_OF_ID_INDEX
+cluster evaluation_textanswer using NAME_OF_ID_INDEX;
 ```
 
 Postgres will remember that these tables were clustered based on these indices and redo the operation when just invoking `cluster`.
@@ -145,7 +145,7 @@ This should run daily:
 
     pushd  <path_to_repository>
     sudo -H -u evap /usr/bin/python manage.py send_reminders
-    sudo -H -u postgres psql -U postgres -d evap -c "cluster"
+    sudo -H -u postgres psql -U postgres -d evap -c "cluster;"
     popd
 
 This should run every five minutes:
