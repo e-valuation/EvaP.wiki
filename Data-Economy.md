@@ -10,7 +10,7 @@ Data deletion
 * Participations can be archived ([#505](https://github.com/fsr-de/EvaP/pull/505)), enabling participants to be deleted (bulk deletion: [#749](https://github.com/fsr-de/EvaP/pull/749))
 * Grade documents can be deleted in bulk for a semester ([#1219](https://github.com/fsr-de/EvaP/pull/1219))
 * Results can be archived ([#1219](https://github.com/fsr-de/EvaP/pull/1219)), making them invisible for all users except managers and the respective contributors
-* When evaluation results are published, text answers that do not meet the threshold for publishing are deleted ([#1188](https://github.com/fsr-de/EvaP/pull/1188/commits/132428255d3a8b70f9d329b87bec0345f998509b#diff-293b09da50fa9fc3f6f832c04020b4c9R419))
+* When evaluation results are published, text answers that do not meet the threshold for publishing and hidden textanswers are deleted (#1188 [(1)](https://github.com/fsr-de/EvaP/pull/1188/commits/132428255d3a8b70f9d329b87bec0345f998509b#diff-293b09da50fa9fc3f6f832c04020b4c9R419) [(2)](https://github.com/fsr-de/EvaP/pull/1188/commits/72a1f3f5a0999c428870f954b1a83277a83f10c0))
 
 Data visibility
 * The user group with the most rights (managers) can be kept very small by the introduction of a second group (reviewers), which can assist managers with reviewing comments ([#920](https://github.com/fsr-de/EvaP/pull/920), [#1230](https://github.com/fsr-de/EvaP/pull/1230)). Reviewers have limited edit rights and cannot see user profiles and archived results.
