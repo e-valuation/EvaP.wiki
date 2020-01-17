@@ -4,7 +4,7 @@ Data creation
 * Rating answers are stored in an aggregated format and not individually ([#584](https://github.com/fsr-de/EvaP/pull/584)), so apart from the first voter (see [#1335](https://github.com/fsr-de/EvaP/issues/1335)), there are no sequential IDs that help grouping the answers by voter.
 * Comments have random IDs ([#1002](https://github.com/fsr-de/EvaP/pull/1002)), otherwise the usually sequential IDs would enable grouping comments by voter.
 * Random IDs have also been applied to rating answers ([#1341](https://github.com/fsr-de/EvaP/pull/1341)), since it was previously possible to reconstruct the votes of the first couple voters (see [#1335](https://github.com/fsr-de/EvaP/issues/1335) for an explanation)
-* (tbd) However, at the moment, it is still possible to reconstruct the author of votes with database access (see [#1384](https://github.com/fsr-de/EvaP/issues/1384)
+* (tbd) However, at the moment, it is still possible to reconstruct the author of votes with database access ([#1384](https://github.com/fsr-de/EvaP/issues/1384))
 
 Data deletion
 * Participations can be archived ([#505](https://github.com/fsr-de/EvaP/pull/505)), enabling participants to be deleted (bulk deletion: [#749](https://github.com/fsr-de/EvaP/pull/749))
