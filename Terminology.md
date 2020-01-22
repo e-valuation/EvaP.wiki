@@ -3,34 +3,35 @@
 - Any person using the system at any time is called a **user**/*Benutzer*.
 - Responsible for the evaluation system are the users who are a **manager**/*Manager*. They work as administrators of the system and have full edit rights for users, courses, questionnaires, ...
 - A user supporting the managers during the text answer review process is called **reviewer**/*Reviewer*. These users can access all detailed results and text answers, but cannot edit anything else and cannot access e.g. user profiles. 
-- All users who are added to have teaching roles in a course (lecturers, tutors, etc.) are called **contributors**/*Mitwirkende*.
-- At every time one of the contributors of a course is the **person responsible for the course**/*Lehrveranstaltungs-Verantwortlicher*. This role is assigned by the student representatives.
-- Every contributor can get assigned **edit rights**/*Bearbeitungsrechte* for a course by any person who already has these edit rights for this very course and thereby becomes an **editor**/*Bearbeiter*. The responsible person always has edit rights. Editors can add and remove contributors to/from the course, assign questionnaires, and change the course information.
-- **Delegates**/*Stellvertreter* are users who are assigned to other users. A delegate has the combined edit rights for courses of all users he or she is **representing**.
+- All users for whom questions are asked in an evaluation (lecturers, tutors, etc.) are called **contributors**/*Mitwirkende*.
+- Each course has at least one **responsible person**/*Verantwortlicher*. This role is assigned on import or manually by the managers.
+- Every contributor can get assigned **edit rights**/*Bearbeitungsrechte* for an evaluation by any person who already has these edit rights for this very evaluation and thereby becomes an **editor**/*Bearbeiter*. The responsible persons always have edit rights for all evaluations in the courses they are responsible for. Editors can add and remove contributors to/from the evaluation, assign questionnaires, and change the evaluation data.
+- **Delegates**/*Stellvertreter* are users who are assigned to other users. A delegate has the combined edit rights for evaluations of all users he or she is **representing**.
 - **CC-Users**/*CC-Benutzer* are users who are receiving a copy of all emails that are sent to their **CC'ing users**/*in CC setzende Benutzer*. 
-- A **student**/*Student* is a person participating in a course.
-- Students who are participating in a course are called **participants**/*Teilnehmende* of that course.
-- Students who took part in the evaluation of a course are called **voters**/*Abstimmende*.
-- Participants who did not yet take part in the evaluation of a course are called **due participants**/*ausstehende Teilnehmende*.
-- Users without Kerberos credentials need a **login key**/*Anmeldeschlüssel* to log in. Those users are called **external users**/*externe Benutzer*.
+- A **student**/*Student* is a person participating in an evaluation.
+- Students who are participating in an evaluation are called **participants**/*Teilnehmende* of that evaluation.
+- Students who took part in the evaluation are called **voters**/*Abstimmende*.
+- Participants who did not yet take part in the evaluation are called **due participants**/*ausstehende Teilnehmende*.
+- Users without credentials need a **login key**/*Anmeldeschlüssel* to log in. Those users are called **external users**/*externe Benutzer*.
 
 ### Semester
 - A **semester**/*Semester* describes a period in which courses can take place. It only has a name but no specified dates.
-- There is always one **active semester**/*aktives Semester*, which is usually the semester which was created last. It's used for filtering those courses, which are currently of interest.
+- There is always one **active semester**/*aktives Semester*, which is the semester which was created last. It's used for filtering those courses, which are currently of interest.
 
-### Courses
-(Note: we didn't choose "class" because it's a keyword in python)
-
+### Courses and Evaluations
 - Every single teaching instance is called a **course**/*Veranstaltung*.
 - A course is always part of a semester.
 - Amongst others, courses consist of:
-	- A **course name**/*Veranstaltungsname*
-	- A **course type**/*Veranstaltungstyp* decribing the kind of course (e.g. lecture, seminar, project)
-	- A **degree**/*Studiengang* (i.e. Bachelor or Master)
-	- An **evaluation period**/*Evaluierungszeitraum* in which the course is available for evaluation
-	- Questionnaires that are assigned to the course.
-	- The current **state**/*Zustand* of the course (see [[Evaluation States]])
-- A special type of course are the **single results**/*Einzelergebnisse*. They are never open for evaluation, have no participants, and a single grading question, to which the answer counts are entered manually by the managers.
+	- A **course name**/*Veranstaltungsname*.
+	- A **course type**/*Veranstaltungstyp* decribing the kind of course (e.g., lecture, seminar, project).
+	- One or several **degrees**/*Studiengänge* (i.e. Bachelor or Master).
+	- One or several **responsibles**/*Verantwortliche*.
+- Each course can have several **evaluations**/*Evaluierungen*. These consist of:
+	- An **evaluation name**/*Evaluierungsname*, which can be empty. The displayed name for an evaluation is the combination of the course's name and the evaluation name.
+	- An **evaluation period**/*Evaluierungszeitraum* in which the evaluation takes place
+	- Questionnaires that are assigned to the evaluation (see below).
+	- The current **state**/*Zustand* of the evaluation (see [[Evaluation States]]).
+- A special type of evaluation are the **single results**/*Einzelergebnisse*. They are never open for evaluation, have no participants, and a single grading question, to which the answer counts are entered manually by the managers.
 
 ### Questionnaires
 
