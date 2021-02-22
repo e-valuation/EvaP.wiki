@@ -5,6 +5,7 @@ Here are some tips, roughly ordered by usefulness:
 * run **`manage.py migrate`** whenever you pull changes with new migrations
 * run **`manage.py makemigrations`** whenever you change any models
 * run **`manage.py reload_testdata`** to throw away the database and reload the test_data
+* run **`manage.py scss --watch`** if you want to compile your stylesheets automatically. (otherwise this happens only once on `management.py run`)
 * use [poedit ](http://poedit.net/) to edit the translation files
 * run **`manage.py shell_plus`** to interactively test python code
    * in contrast to `shell`, this automatically imports e.g. all models.
@@ -15,6 +16,3 @@ Here are some tips, roughly ordered by usefulness:
    * you have to run **`manage.py collectstatic`** when static files change
    * easiest way to reroute console output to apache error logs: put **`sys.stdout = sys.stderr`** into manage.py
    * access logs via: **`sudo su -c "less /var/log/apache2/evap_error.log"`**
-* styles are only recompiled when you change the main `evap.scss`.
-   If you want to automatically recompile the styles even for other files,
-   you can comment out the config line `COMPRESS_CACHEABLE_PRECOMPILERS` in `settings.py`.
