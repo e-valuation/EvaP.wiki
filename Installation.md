@@ -112,8 +112,10 @@ INSTALLED_APPS += ('django_auth_kerberos',)
 MIDDLEWARE_CLASSES += ('django_auth_kerberos.backends.KrbBackend',)
 ```
 
-Database Clustering
+Database Vacuuming and Clustering
 ------------------------------------------
+We want to hide insertion order of some tuples (see #1384). For this, old MVCC tuples ("dead tuples") need to be removed. We use a cronjob regularly executing [`VACUUM`](https://www.postgresql.org/docs/9.1/sql-vacuum.html). This does not need any further setup, by default, all tables are vacuumed. By running `VACUUM` first, and then `CLUSTER`, we don't need to use `VACUUM FULL` as `CLUSTER` rewrites the whole table, anyway.
+
 Changes introduced in #1335 rely on postgres regularly clustering a table (https://www.postgresql.org/docs/9.1/sql-cluster.html). The regular re-execution will be set up with a cronjob listed below, but initially, these commands will have to be run once after setting up evap:
 ```
 # Open psql as user postgres, select database evap
@@ -145,6 +147,7 @@ This should run daily:
 
     pushd  <path_to_repository>
     sudo -H -u evap /usr/bin/python manage.py send_reminders
+    sudo -H -u postgres psql -U postgres -d evap -c "vacuum;"
     sudo -H -u postgres psql -U postgres -d evap -c "cluster;"
     popd
 
