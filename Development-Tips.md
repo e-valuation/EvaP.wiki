@@ -7,7 +7,7 @@
 * run **`manage.py migrate`** whenever you pull changes with new migrations
 * run **`manage.py makemigrations`** whenever you change any models
 * run **`manage.py reload_testdata`** to throw away the database and reload the test_data
-* run **`manage.py scss --watch`** if you want to compile your stylesheets automatically. (otherwise this happens only once on `management.py run`)
+* run **`manage.py scss --watch`** if you want to compile your stylesheets automatically. (otherwise this happens only once on `manage.py run`)
 * run **`manage.py shell_plus`** to interactively test python code
    * in contrast to `shell`, this automatically imports e.g. all models.
 * use **`manage.py dump_testdata`** for creating a new test_data.json
