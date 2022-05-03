@@ -82,7 +82,10 @@ WSGIDaemonProcess evap processes=2 threads=15 display-name=%{GROUP} user=evap py
 WSGIProcessGroup evap
 ```
 
-Also, change the file `mods-available/wsgi.load` in the Apache directory to use the version from the virtual environment:  
+### mod_wsgi
+The apache2 wsgi module must be installed and enabled. For Debian and Ubuntu, this can be done by installing the `libapache2-mod-wsgi-py3` package. You may have to `sudo a2enmod wsgi` afterwards.
+
+On other systems, you can install the python package [mod_wsgi](https://pypi.org/project/mod-wsgi/) and adding a load script to `apache2/mods_available` that contains the following LoadModule statement with your matching path:
 `LoadModule wsgi_module /opt/evap/env/lib/python3.7/site-packages/mod_wsgi/server/mod_wsgi-py37.cpython-37m-x86_64-linux-gnu.so`
 
 For further details about the Apache and WSGI configuration see
