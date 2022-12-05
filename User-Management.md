@@ -35,7 +35,7 @@ This is handled in [evaluation/auth.py](https://github.com/fsr-itse/EvaP/blob/ma
 
 ### Authentication with username and password without an SSO provider
 
-For development, where usually no SSO backend is available, the [test_data.json](https://github.com/fsr-itse/EvaP/blob/master/evap/evaluation/fixtures/test_data.json) fixture includes lots of users with the password `evap`. Currently there is no way to set a user's password via the UI. 
+For development, where usually no SSO backend is available, the [test_data.json](https://github.com/e-valuation/EvaP/blob/main/evap/development/fixtures/test_data.json) fixture includes lots of users with the password `evap`. Currently there is no way to set a user's password via the UI. 
 
 ### How are manager, reviewer and grade publisher rights assigned?
 
