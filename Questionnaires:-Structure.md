@@ -1,8 +1,7 @@
 ### Concept
 
-EvaP uses a modular system for assembling questionnaires for the evaluation of a course. With this approach, it is easy to add new course types and at the same time allows comparing courses of different types due to shared questionnaires. The user is free to choose any topic when composing a new questionnaire, it does not need to be tied to a specific course type.
+EvaP uses a modular system for assembling questionnaires for the evaluations. With this approach, it is easy to add questionnaires for new course types and at the same time allows comparing courses of different types due to shared questionnaires. The user is free to choose any topic when composing a new questionnaire, it does not need to be tied to a specific course type.
 
-An alternative would have been to determine the questionnaires for a course strictly by its course type. This proved to be too inflexible and difficult to maintain for mixed course types like a lecture with a project.
 
 ### Questionnaire types
 
@@ -10,7 +9,7 @@ There are two questionnaire types:
 * General questionnaires refer to a course in general, e.g. teaching materials and contents. They can either be placed above or below the contributor questionnaires. 
 * Contributor questionnaires refer to a contributor, e.g. a lecturer or teaching assistant.
 
-Contributor questionnaires cannot be assigned to courses and vice versa.
+Contributor questionnaires cannot be assigned as general questionnaires in an evaluation and vice versa.
 
 Each questionnaire has a title and one or more questions.
 
@@ -27,6 +26,7 @@ There are multiple question types:
 * Text questions can be answered in a text field. These text answers are reviewed by staff users before publishing.
 
 For all non-text questions there is also the option to select a "no answer" field when evaluating. This might lead students to spend less thoughts on their answers, but was considered necessary nonetheless, because not everyone might be able to answer every question.
+Also, for all non-text questions the option "allow additional text answers" can be selected. This adds an optional text answer field for additional remarks to this question.
 
 
 ### Questionnaire attributes
@@ -38,8 +38,8 @@ For all non-text questions there is also the option to select a "no answer" fiel
   * Public name/title: The title will be the headline of the questionnaire as shown to students.
   * Introduction: A short text shown below the headline that explains/introduces the questionnaire.
 * Internal attributes:
+  * Type: Either `TOP`/`BOTTOM` for general questionnaires shown before or after the contributor questionnaires or `CONTRIBUTOR` for contributor questionnaires.
   * Sorting index: Higher numbers make the questionnaire appear farther down the page. Useful to e.g. move general comment questions to the bottom of the page.
-  * Is for contributors: See "Questionnaire types" section above.
   * Obsolete: Hides the questionnaire in questionnaire selection widgets.
 
 
