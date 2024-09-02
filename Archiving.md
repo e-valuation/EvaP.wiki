@@ -5,7 +5,7 @@ The "Archive participations" button on the staff's semester view site decouples 
 
 It is not possible to archive individual evaluations, only whole semesters. Semesters can only be archived if all of their evaluations are in the states "new" or "published".
 
-Contributors can never be deleted. There is currently no way to decouple contributor accounts from their results, and it is not planned to implement that. In case a new user with the same username needs to be created, there's a workaround: One can give the existing contributor a new username, e.g. by appending their ID to their previous username, as that username is not visible to users except in some staff pages. The importer will warn if a new contributor with the same username but different email address is about to be added.
+Contributors can never be deleted. There is currently no way to decouple contributor accounts from their results, and it is not planned to implement that.
 
 ### Grade document deletion
 On the semester index page, managers can delete all grade documents for a specific semester as part of the archiving process.
