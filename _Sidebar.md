@@ -11,8 +11,8 @@
     1. [[Users and their Rights]]
     1. [[User Management]]
     1. [[Archiving]]
-    1. [[Questionnaires - Structure]]
-    1. [[Questionnaires - Assignment]]
+    1. [[Questionnaire Structure]]
+    1. [[Questionnaire Assignment]]
     1. [[Emails]]
 1. Evaluation Process
     1. [[Evaluation States]]
