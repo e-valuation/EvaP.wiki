@@ -13,7 +13,7 @@ Contributor questionnaires cannot be assigned as general questionnaires in an ev
 
 Each questionnaire has a title and one or more questions.
 
-Each course can have multiple general questionnaires assigned and to each contributor of a course, a different set of contributor questionnaires can be assigned (see [[Assignment | Questionnaires: Assignment]])
+Each course can have multiple general questionnaires assigned and to each contributor of a course, a different set of contributor questionnaires can be assigned (see [[Assignment | Questionnaire Assignment]])
 
 
 ### Question types
@@ -31,7 +31,7 @@ Also, for all non-text questions the option "allow additional text answers" can 
 
 ### Questionnaire attributes
 
-* Attributes that are shown to lecturers and managers to help with [[questionnaire assignment | Questionnaires: Assignment]]:
+* Attributes that are shown to lecturers and managers to help with [[questionnaire assignment | Questionnaire Assignment]]:
   * Name: A short name describing the main use of the questionnaire, e.g. "Lecture - teaching materials"
   * Description: A tooltip that is shown during assignment to provide a more detailed description of the questionnaire's contents.
 * Attributes that are visible to students:
