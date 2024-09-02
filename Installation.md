@@ -17,7 +17,7 @@ Manual Installation Instructions
 On Linux, we recommend that you install the application into the directory ``/opt/evap`` according to the filesystem hierarchy standard.
 
 * After cloning the repository, follow the steps in the [script used to create the Vagrant VM](https://github.com/fsr-itse/EvaP/blob/master/deployment/provision_vagrant_vm.sh).
-* The apache server is not necessarily needed for development. When using it, make sure that all files and directories are readable by the Apache web server. Additionally please make sure that the directory ``evap/upload`` is writable by the web server.
+* The apache server is not necessarily needed for development. When using it, make sure that all files and directories are readable by the Apache web server. Additionally please make sure that the directories ``evap/upload`` and ``evap/logs`` are writable by the web server.
 * If you do not want to use the test data, you can use ``python manage.py createsuperuser`` to create a user to be able to log in.
 
 
