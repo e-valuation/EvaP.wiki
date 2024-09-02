@@ -11,6 +11,7 @@
 * run **`manage.py shell_plus`** to interactively test python code
    * in contrast to `shell`, this automatically imports e.g. all models.
 * use **`manage.py dump_testdata`** for creating a new test_data.json
+* run **`manage.py translate`** as a shortcut for `makemessages` for the required German translation with appropriate arguments
 
 ### Git
 We have a list of commits that clutter `git blame` history in `.git-blame-ignore-revs`. You can pass `--ignore-revs-file .git-blame-ignore-revs` to git in order to ignore these commits. You probably want to set up your git to automatically do this, using:
