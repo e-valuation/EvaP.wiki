@@ -2,7 +2,11 @@
 
 ### Publishing Results
 
-When publishing the results (moving them from the state *evaluated* to *published* by a staff user) the evaluation is accessible from the results index page.
+When results are published, the evaluation is accessible from the results index page and other users can see the detailed results.  
+There are several ways to publish results:
+- Staff users move an evaluation from the *reviewed* to *published* state by using the operation on the semester page.
+- When the evaluation period ends, EvaP checks if the text answers of the evaluation have been fully reviewed and the grading process has been completed (`wait_for_grade_upload_before_publishing` is `false`, a grade document with final grades has been uploaded, or it's been confirmed that grades have been received but won't be uploaded). If both are true, the results will be published automatically.
+- When a grade uploader uploads a grade document with final grades, or confirms that grades have been received but won't be uploaded, EvaP checks if the text answers of the evaluation have been fully reviewed. If so, the results will be published automatically.
 
 
 ### What gets published
