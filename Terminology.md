@@ -1,3 +1,5 @@
+*Note on inclusive language: EvaP uses the middle dot for designations of persons in German translations, such as "Dozent·in" (lecturer).*
+
 ### People
 
 - Any person using the system at any time is called a **user**/*Benutzer*.
@@ -13,6 +15,8 @@
 - Students who voted in the evaluation are called **voters**/*Abstimmende*.
 - Participants who did not yet vote in the evaluation are called **due participants**/*ausstehende Teilnehmende*.
 - Users without credentials need a **login key**/*Anmeldeschlüssel* to log in. Those users are called **external users**/*externe Benutzer*.
+- Users who can upload grade documents are **grade publishers**/*Notenveröffentlicher·innen*.
+- User accounts which are representing groups of users (e.g., distribution lists) are **proxy users**/*Proxy-Accounts*.
 
 ### Semester
 - A **semester**/*Semester* describes a period in which courses can take place. It only has a name but no specified dates.
