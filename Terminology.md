@@ -9,9 +9,9 @@
 - **Delegates**/*Stellvertreter* are users who are assigned to other users. A delegate has the combined edit rights for evaluations of all users he or she is **representing**.
 - **CC-Users**/*CC-Benutzer* are users who are receiving a copy of all emails that are sent to their **CC'ing users**/*in CC setzende Benutzer*. 
 - A **student**/*Student* is a person participating in an evaluation.
-- Students who are participating in an evaluation are called **participants**/*Teilnehmende* of that evaluation.
-- Students who took part in the evaluation are called **voters**/*Abstimmende*.
-- Participants who did not yet take part in the evaluation are called **due participants**/*ausstehende Teilnehmende*.
+- Students who can participate in an evaluation are called **participants**/*Teilnehmende* of that evaluation.
+- Students who voted in the evaluation are called **voters**/*Abstimmende*.
+- Participants who did not yet vote in the evaluation are called **due participants**/*ausstehende Teilnehmende*.
 - Users without credentials need a **login key**/*Anmeldeschlüssel* to log in. Those users are called **external users**/*externe Benutzer*.
 
 ### Semester
@@ -20,11 +20,11 @@
 
 ### Courses and Evaluations
 - Every single teaching instance is called a **course**/*Veranstaltung*.
-- A course is always part of a semester.
+- A course is placed in a semester.
 - Amongst others, courses consist of:
 	- A **course name**/*Veranstaltungsname*.
 	- A **course type**/*Veranstaltungstyp* decribing the kind of course (e.g., lecture, seminar, project).
-	- One or several **degrees**/*Studiengänge* (i.e. Bachelor or Master).
+	- One or several **programs**/*Studiengänge* (i.e. "Bachelor Computer Science" or "Master Data Engineering").
 	- One or several **responsibles**/*Verantwortliche*.
 - Each course can have several **evaluations**/*Evaluierungen*. These consist of:
 	- An **evaluation name**/*Evaluierungsname*, which can be empty. The displayed name for an evaluation is the combination of the course's name and the evaluation name.
@@ -40,7 +40,7 @@
 - To submit a questionnaire during the evaluation process each question must have exactly one **answer**/*Antwort*.
 - An answer can either be given on a **Likert scale**/*Likert-Skala*, a **Bipolar scale**/*Bipolare Skala*, a **grading scale**/*Noten-Skala*, as **yes/no answer**/*Ja-nein-Antwort*, or in a **free text field**/*Freitext-Feld*.
 - A possible answer is also rating **no answer**/*keine Angabe* respectively submitting an empty text field.
-- Questionnaires have a **questionnaire type**/*Fragebogentyp* defining whether it's used to evaluate courses (**general questionnaire**/*Allgemeiner Fragebogen*) or contributors (**contributor questionnaire**/*Personenfragebogen*).
+- Questionnaires have a **questionnaire type**/*Fragebogentyp* defining whether it's used to evaluate contributors (**contributor questionnaire**/*Fragebogen zu Mitwirkenden*) or courses (**general questionnaire**/*allgemeiner Fragebogen*). General questionnaires can be placed above (**top questionnaire**/*obenstehender Fragebogen*) or below (**bottom questionnaire**/*untenstehender Fragebogen*) the contributor questionnaires.
 
 ### Data
 
@@ -48,5 +48,6 @@
 
 ### Rewards
 
-- Students can get **reward points**/*Belohnungspunkte*, when they evaluated all their courses in one semester.
-- These points can be redeemed for **Reward Point Redemption Events**/*Veranstaltungen zum Einlösen von Belohnungspunkten*, which can be created by staff users.
+- Students can get **reward points**/*Belohnungspunkte*, when they submit their evaluations.
+- Reward points **are granted**/*werden vergeben* and **can be redeemed**/*können eingelöst werden*.
+- They can be redeemed for **Reward Point Redemption Events**/*Veranstaltungen zum Einlösen von Belohnungspunkten*, which are created by staff users.
