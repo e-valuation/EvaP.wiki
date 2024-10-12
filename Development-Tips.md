@@ -25,9 +25,20 @@ It probably makes sense to integrate our linter, `pylint`, and our code formatte
 ### Translation
 Use [poedit](http://poedit.net/) to edit the translation files
 
-### Vagrant VM
-* If the vagrant VM does not boot, open the virtualbox gui and click on the "Show" button. If you always want this window to open: Search for some commented-out lines in the vagrant file and uncomment them.
-* We use pylint, which is quite resource heavy. It might get stuck with the 1GB of RAM the VM allocates by default. You might want to increase this for pylint to run successful in the VM.
+### Automatic Environment Activation
+
+To automatically activate the `nix develop` environment when entering the `EvaP` directory, you can install [`direnv`](https://direnv.net/) and [`nix-direnv`](https://github.com/nix-community/nix-direnv).
+Afterwards, create the file `.envrc` with the following contents:
+```
+use flake
+```
+
+### Extra Packages
+
+To install additional packages in the `nix develop` environment, use the `extraPackages` and `extraPythonPackages` arguments when importing `shell.nix` in `flake.nix`. 
+Find the packages you are looking for at https://search.nixos.org/packages.
+Make sure to not include these changes in your git commits.
+You can use `git update-index --assume-unchanged`, if you know what you are doing.
 
 ### Testing EvaP running behind a full webserver (apache) instead of the django development server
 There's an apache server installed in the vagrant vm. It is running by default and accessible on the host machinne at http://localhost:8001:
