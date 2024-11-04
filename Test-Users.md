@@ -6,7 +6,7 @@ Here you can find a list of some special test users as whom you can login on the
 - `responsible@institution.example.com`: A user who is responsible for several courses. Can edit evaluations.
 - `delegate@institution.example.com`: Delegate of user "responsible".
 - `editor@institution.example.com`: A user who can edit an evaluation as a contributor.
-- `contributor@insitution.example.com`: A user who used to be a student and now contributes in an evaluation.
+- `contributor@institution.example.com`: A user who used to be a student and now contributes in an evaluation.
 - `grade_publisher@institution.example.com`: A user who can upload grade documents.
 - `manager@institution.example.com`: A user who is a manager on the platform.
 - `reviewer@institution.example.com`: A user who is a reviewer on the platform.
