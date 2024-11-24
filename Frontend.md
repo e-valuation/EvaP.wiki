@@ -43,13 +43,13 @@ For newly written code, it is preferred to use Typescript and have no dependency
 There are three modes of frontend testing:
 
 #### Automated unit tests
-These live in `static/ts/__tests__/unit` and test the code of a single typescript module.
+These live in `static/ts/tests/unit` and test the code of a single typescript module.
 As sometimes tests are interested in module parts which are not marked as `export`,
 these can be put in a `export testable` object to directly access the units of interest
 without annotating too much units with `export`.
 
 #### Automated frontend tests
-These live in `static/ts/__tests__/frontend` and test a page with all its client assets.
+These live in `static/ts/tests/frontend` and test a page with all its client assets.
 With the help of the `puppeteer` framework, these tests actually run in a browser
 to provide a close abstraction layer to an actual user.
 Before running frontend tests, the page have to be rendered with `manage.py ts render_pages`.
