@@ -1,14 +1,10 @@
 Development Installation
 ============
 
-Vagrant
+Development Environment
 ------------
 
-It's easiest to use the Vagrant VM. For installation instructions using Vagrant, check out the [README](https://github.com/fsr-itse/EvaP#installation). This creates a fully working EvaP instance including a database and test data.
-
-You can use EvaP at ``http://localhost:8000/`` on your host (an apache instance is available at ``http://localhost:8001/``), write code in your git repo, and access the VM with ``vagrant ssh``. Your git checkout is mounted in ``/vagrant`` there.
-
-Use ``vagrant halt`` to shutdown the VM, and ``vagrant destroy`` to delete it.
+For development, it's easiest to use the setup described in the [README](https://github.com/e-valuation/EvaP?tab=readme-ov-file#development-setup). This creates a fully working EvaP instance including a managed database and in-memory cache as well as test data.
 
 
 Manual Installation Instructions
