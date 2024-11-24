@@ -39,10 +39,3 @@ To install additional packages in the `nix develop` environment, use the `extraP
 Find the packages you are looking for at https://search.nixos.org/packages.
 Make sure to not include these changes in your git commits.
 You can use `git update-index --assume-unchanged`, if you know what you are doing.
-
-### Testing EvaP running behind a full webserver (apache) instead of the django development server
-There's an apache server installed in the vagrant vm. It is running by default and accessible on the host machinne at http://localhost:8001:
-* you have to run **`service apache2 reload`** when python code changes
-* you have to run **`manage.py collectstatic`** when static files change
-* easiest way to reroute console output to apache error logs: put **`sys.stdout = sys.stderr`** into manage.py
-* access logs via: **`sudo su -c "less /var/log/apache2/evap_error.log"`**
