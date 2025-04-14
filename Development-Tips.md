@@ -8,8 +8,7 @@
 * run **`manage.py makemigrations`** whenever you change any models
 * run **`manage.py reload_testdata`** to throw away the database and reload the test_data
 * run **`manage.py scss --watch`** if you want to compile your stylesheets automatically. (otherwise this happens only once on `manage.py run`)
-* run **`manage.py shell_plus`** to interactively test python code
-   * in contrast to `shell`, this automatically imports e.g. all models.
+* run **`manage.py shell`** to interactively test python code (or try `shell_plus` which has some more fanciness)
 * use **`manage.py dump_testdata`** for creating a new test_data.json
 * run **`manage.py translate`** as a shortcut for `makemessages` for the required German translation with appropriate arguments
 
