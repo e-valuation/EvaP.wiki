@@ -32,6 +32,11 @@ Afterwards, create the file `.envrc` with the following contents:
 use flake
 ```
 
+We also provide a `evap-dev-with-lsp` dev shell where additionally LSP packages are available (helpful in vim/neovim/vscode). For bisecting or other use cases where you jump between git commits frequently, you can "pin" the environment specification to always use the "official" main branch state, independently of your local commit.
+```
+use flake github:e-valuation/evap/#evap-dev-with-lsp
+```
+
 ### Extra Packages
 
 To install additional packages in the `nix develop` environment, use the `extraPackages` and `extraPythonPackages` arguments when importing `shell.nix` in `flake.nix`. 
