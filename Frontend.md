@@ -49,12 +49,16 @@ these can be put in a `export testable` object to directly access the units of i
 without annotating too much units with `export`.
 
 #### Automated frontend tests
-These live in `static/ts/tests/frontend` and test a page with all its client assets.
-With the help of the `puppeteer` framework, these tests actually run in a browser
-to provide a close abstraction layer to an actual user.
-Before running frontend tests, the page have to be rendered with `manage.py ts render_pages`.
-You can also use the rendered pages to troubleshoot problems with a frontend test,
-by visiting `localhost:8000/development/rendered/{fragment}`.
+
+We use Django's `LiveServerTest`s with Selenium to test some frontend specific behavior.
+These test actually run in a browser to provide a close abstraction layer to an actual user.
+To run frontend tests, you have to switch to a specific Nix shell and explicitly select
+frontend tests:
+
+```shell
+nix develop .#evap-frontend-dev
+./manage.py test --tag selenium
+```
 
 #### Manual frontend tests
 If you modify a page which isn’t covered by page tests or you have not
