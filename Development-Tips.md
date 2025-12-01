@@ -43,3 +43,11 @@ To install additional packages in the `nix develop` environment, use the `extraP
 Find the packages you are looking for at https://search.nixos.org/packages.
 Make sure to not include these changes in your git commits.
 You can use `git update-index --assume-unchanged`, if you know what you are doing.
+
+### Updating `uv.lock`
+
+To update `uv.lock` from the current `pyproject.toml`, run
+```
+nix develop .#impure --command uv lock
+```
+To bump dependency versions, standard uv flags like `--upgrade` can be used.
