@@ -60,6 +60,8 @@ nix develop .#evap-frontend-dev
 ./manage.py test --tag selenium
 ```
 
+* If selenium uses the wrong firefox binary (Ubuntu: even though `which selenium` points to the nix-version, `selenium-manager` decides to use `/usr/bin/firefox`, which makes the tests fail), you can force-override the instance using `SE_BROWSER_PATH=$(which firefox) ./manage.py test --tag selenium --headed`. Pointers: `selenium/webdriver/common/selenium_manager.py`, https://www.selenium.dev/documentation/selenium_manager/
+
 #### Manual frontend tests
 If you modify a page which isn’t covered by page tests or you have not
 enough confidence into them, you still can resort to a manual process.
